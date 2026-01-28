@@ -1,0 +1,99 @@
+.empty {
+    text-align: center;
+    padding: var(--space-8);
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    color: var(--color-gray-500);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.card {
+    padding: var(--space-4);
+}
+
+.cardContent {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+}
+
+.dateTime {
+    flex-shrink: 0;
+    text-align: center;
+    padding: var(--space-2) var(--space-3);
+    background: var(--color-primary-lighter);
+    border-radius: var(--radius-lg);
+    min-width: 80px;
+}
+
+.date {
+    display: block;
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-gray-600);
+}
+
+.time {
+    display: block;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-gray-900);
+}
+
+.details {
+    flex: 1;
+    min-width: 0;
+}
+
+.serviceName {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-gray-900);
+    margin-bottom: var(--space-1);
+}
+
+.providerName {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-500);
+    margin-bottom: var(--space-2);
+}
+
+.meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.duration {
+    font-size: var(--font-size-xs);
+    color: var(--color-gray-400);
+}
+
+.actions {
+    flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+    .cardContent {
+        flex-direction: column;
+    }
+
+    .dateTime {
+        display: flex;
+        gap: var(--space-2);
+        padding: var(--space-2);
+    }
+
+    .actions {
+        width: 100%;
+    }
+
+    .actions button {
+        width: 100%;
+    }
+}

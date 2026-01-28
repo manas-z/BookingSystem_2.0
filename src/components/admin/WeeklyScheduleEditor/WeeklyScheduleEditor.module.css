@@ -1,0 +1,204 @@
+/* Layout */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f3f4f6;
+    margin-bottom: 0;
+}
+
+.title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.headerActions {
+    display: flex;
+    gap: 12px;
+}
+
+.copyButton {
+    color: #2563eb;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.copyButton:hover {
+    background: #eff6ff;
+}
+
+/* Grid System */
+.gridHeader {
+    display: grid;
+    grid-template-columns: 140px 80px 1fr 60px; /* Action column wider to catch edge */
+    padding: 12px 24px; /* Internal padding matches card */
+    border-bottom: 1px solid #f3f4f6;
+    margin-bottom: 0;
+    align-items: center;
+    background: #f9fafb; /* Subtle header bg like reference */
+    border-radius: 8px 8px 0 0;
+}
+
+.scheduleRow {
+    display: grid;
+    grid-template-columns: 140px 80px 1fr 60px;
+    align-items: start;
+    padding: 24px; /* Match header padding */
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.scheduleRow:last-child {
+    border-bottom: none;
+}
+
+.headerLabel {
+    color: #9ca3af;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.dayLabel {
+    font-weight: 600;
+    color: #111827;
+    font-size: 0.95rem;
+    padding-top: 10px; /* Optical alignment with input */
+}
+
+/* Switch */
+.switchWrapper {
+    padding-top: 8px;
+}
+
+.switch {
+    width: 44px;
+    height: 24px;
+    background: #e5e7eb;
+    border-radius: 99px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.switch.active {
+    background: #2563eb;
+}
+
+.switchKnob {
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.2s;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.switch.active .switchKnob {
+    transform: translateX(20px);
+}
+
+/* Slots */
+.slotsContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.unavailableText {
+    color: #9ca3af;
+    font-style: italic;
+    font-size: 0.9rem;
+    padding-top: 10px;
+}
+
+.slotRow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.timeInput {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    color: #111827;
+    width: 140px; /* Slightly wider for ease */
+    outline: none;
+    background: white;
+    transition: border-color 0.2s;
+    font-family: inherit;
+}
+
+.timeInput:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.1);
+}
+
+.separator {
+    color: #d1d5db;
+}
+
+/* Buttons */
+.iconBtn {
+    color: #9ca3af;
+    cursor: pointer;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    padding: 6px;
+    border-radius: 4px;
+}
+
+.iconBtn:hover {
+    color: #111827;
+    background: #f3f4f6;
+}
+
+.plusBtn {
+    color: #2563eb;
+    padding-top: 8px; 
+}
+
+.plusBtn:hover {
+    color: #1d4ed8;
+    background: transparent;
+}
+
+.actionsColumn {
+    display: flex;
+    justify-content: flex-end; /* Align + button to far right */
+    padding-right: 8px;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #f3f4f6;
+}

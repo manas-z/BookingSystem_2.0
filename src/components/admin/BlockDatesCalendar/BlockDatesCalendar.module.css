@@ -1,0 +1,137 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    padding: 24px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.header {
+    margin-bottom: 0px;
+}
+
+.title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.subtitle {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-top: 4px;
+}
+
+/* Calendar Card Internal */
+.calendarCard {
+    /* Container for grid */
+}
+
+.calendarHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    padding: 0 8px;
+}
+
+.monthTitle {
+    font-weight: 700;
+    color: #111827;
+    font-size: 1rem;
+}
+
+.navBtn {
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.navBtn:hover {
+    background: #f9fafb;
+    border-color: #d1d5db;
+    color: #374151;
+}
+
+/* Grid */
+.calendarGrid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+    text-align: center;
+}
+
+.dayLabel {
+    font-size: 0.70rem;
+    font-weight: 600;
+    color: #9ca3af;
+    text-transform: uppercase;
+    padding-bottom: 8px;
+}
+
+.dayCell {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: #374151;
+    border-radius: 10px; /* Squircle radius */
+    cursor: pointer;
+    transition: all 0.2s;
+    background: transparent;
+    border: 1px solid transparent;
+    position: relative;
+    padding: 0;
+}
+
+.dayCell:hover {
+    background: #f3f4f6;
+}
+
+.dayNumber {
+    z-index: 1;
+}
+
+/* Today */
+.dayCell.today {
+    color: #2563eb;
+    font-weight: 700;
+}
+
+/* Blocked State - RED styles */
+.dayCell.blocked {
+    background: rgba(239, 68, 68, 0.05); /* Very light red bg */
+    border: 1px solid #ef4444; /* Red-500 */
+    color: #ef4444;
+}
+
+.dayCell.blocked .dayNumber {
+    text-decoration: line-through; /* Strikethrough */
+    opacity: 0.7;
+}
+
+.xIcon {
+    position: absolute;
+    bottom: 4px;
+    color: #ef4444;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.emptyCell {
+    visibility: hidden;
+}

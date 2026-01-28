@@ -1,0 +1,87 @@
+.empty {
+    text-align: center;
+    padding: var(--space-4);
+    color: var(--color-gray-500);
+    font-size: var(--font-size-sm);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-2) 0;
+}
+
+.timeColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    min-width: 60px;
+}
+
+.time {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-gray-900);
+}
+
+.duration {
+    font-size: var(--font-size-xs);
+    color: var(--color-gray-500);
+}
+
+.indicator {
+    width: 3px;
+    height: 36px;
+    background: #2563EB;
+    border-radius: var(--radius-full);
+    flex-shrink: 0;
+}
+
+.details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 2px;
+}
+
+.clientName {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-gray-900);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.serviceName {
+    font-size: var(--font-size-xs);
+    color: var(--color-gray-500);
+}
+
+.badge {
+    padding: 3px 8px;
+    border-radius: var(--radius-sm);
+    font-size: 10px;
+    font-weight: var(--font-weight-bold);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    flex-shrink: 0;
+}
+
+.badge.confirmed {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.badge.pending {
+    background: #fef3c7;
+    color: #d97706;
+}

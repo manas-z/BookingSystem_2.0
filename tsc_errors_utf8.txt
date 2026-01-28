@@ -1,0 +1,22 @@
+﻿src/app/[slug]/book/page.tsx(30,37): error TS2339: Property 'id' does not exist on type 'never'.
+src/app/[slug]/page.tsx(38,37): error TS2339: Property 'id' does not exist on type 'never'.
+src/app/[slug]/page.tsx(46,37): error TS2339: Property 'id' does not exist on type 'never'.
+src/components/booking/ConfirmStep/ConfirmStep.tsx(65,39): error TS2345: Argument of type '{ p_email: string; p_name: string; p_phone: string | null; }' is not assignable to parameter of type 'undefined'.
+src/components/booking/ConfirmStep/ConfirmStep.tsx(77,41): error TS2339: Property 'id' does not exist on type 'never'.
+src/components/booking/ConfirmStep/ConfirmStep.tsx(81,52): error TS2339: Property 'status' does not exist on type 'never'.
+src/components/booking/ConfirmStep/ConfirmStep.tsx(108,51): error TS2345: Argument of type '{ p_provider_id: string; p_client_id: any; p_service_id: string; p_start_time: string; p_end_time: string; p_status: "pending_approval" | "pending_calendar"; p_intake_responses: Record<string, string>; p_slot_times: string[]; }' is not assignable to parameter of type 'undefined'.
+src/components/booking/ConfirmStep/ConfirmStep.tsx(110,41): error TS2339: Property 'id' does not exist on type 'never'.
+src/components/booking/ConfirmStep/ConfirmStep.tsx(132,22): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(values: never, options?: { count?: "exact" | "planned" | "estimated" | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "client_provider_relationships", never, "POST">', gave the following error.
+    Argument of type '{ client_id: any; provider_id: string; status: string; }' is not assignable to parameter of type 'never'.
+  Overload 2 of 2, '(values: never[], options?: { count?: "exact" | "planned" | "estimated" | undefined; defaultToNull?: boolean | undefined; } | undefined): PostgrestFilterBuilder<{ PostgrestVersion: "12"; }, never, never, null, "client_provider_relationships", never, "POST">', gave the following error.
+    Object literal may only specify known properties, and 'client_id' does not exist in type 'never[]'.
+src/components/booking/ConfirmStep/ConfirmStep.tsx(133,43): error TS2339: Property 'id' does not exist on type 'never'.
+src/components/booking/ConfirmStep/ConfirmStep.tsx(140,36): error TS2339: Property 'id' does not exist on type 'never'.
+src/components/booking/TimeStep/TimeStep.tsx(69,29): error TS2339: Property 'slots_json' does not exist on type 'never'.
+src/components/booking/TimeStep/TimeStep.tsx(70,48): error TS2339: Property 'slots_json' does not exist on type 'never'.
+src/components/booking/TimeStep/TimeStep.tsx(153,65): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/booking/TimeStep/TimeStep.tsx(162,55): error TS7006: Parameter 'slot' implicitly has an 'any' type.
+src/components/booking/TimeStep/TimeStep.tsx(217,34): error TS2339: Property 'slot_start' does not exist on type 'never'.
+src/components/booking/TimeStep/TimeStep.tsx(226,44): error TS2339: Property 'start_time' does not exist on type 'never'.
+src/components/booking/TimeStep/TimeStep.tsx(227,40): error TS2339: Property 'end_time' does not exist on type 'never'.

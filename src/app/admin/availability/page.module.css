@@ -1,0 +1,107 @@
+.page {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f9fafb;
+    width: 100%; /* Ensure container takes full width */
+}
+
+.main {
+    flex: 1;
+    padding: 32px; /* Standard padding */
+    width: 100%;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.title {
+    font-size: 1.875rem; /* 30px */
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #6b7280;
+    font-size: 1rem;
+    max-width: 800px;
+}
+
+/* 2-Column Grid Layout: Fixed Sidebar Width */
+.contentGrid {
+    display: grid;
+    grid-template-columns: 1fr 380px; /* Fluid Main, Fixed Sidebar */
+    gap: 32px;
+    align-items: start;
+}
+
+/* Column Containers */
+.leftColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0; /* Prevent grid blowout */
+}
+
+.rightColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+/* Sections */
+.sectionCard {
+    background: white;
+    padding: 32px;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.sectionHeader {
+    margin-bottom: 24px;
+}
+
+.sectionTitle {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+/* New: Save Button in Header */
+.saveBtnGlobal {
+    /* If we add a button in the header later */
+}
+
+/* Responsive */
+@media (max-width: 1280px) {
+    .contentGrid {
+        grid-template-columns: 1fr 340px; /* Slightly smaller sidebar on mid-size */
+    }
+}
+
+@media (max-width: 1024px) {
+    .contentGrid {
+        grid-template-columns: 1fr; /* Stack */
+    }
+    
+    .rightColumn {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    
+    .rightColumn > * {
+        flex: 1;
+        min-width: 300px;
+    }
+    
+    .main {
+        padding: 24px;
+    }
+}

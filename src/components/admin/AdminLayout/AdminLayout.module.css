@@ -1,0 +1,18 @@
+.layout {
+    margin-left: 260px;
+    transition: margin-left 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    min-height: 100vh;
+    background: #f8fafc;
+}
+
+.layout.collapsed {
+    margin-left: 80px;
+}
+
+@media (max-width: 768px) {
+
+    .layout,
+    .layout.collapsed {
+        margin-left: 80px;
+    }
+}
